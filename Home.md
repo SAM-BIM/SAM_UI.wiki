@@ -1,19 +1,30 @@
-Welcome to the SAM_UI wiki!
+# SAM_UI Documentation
 
-* Section Views
+Welcome to the SAM_UI reference documentation.
 
-* Section View
+This wiki is to be automatically generated from the source code.
+All UI commands, shortcuts and groupings are extracted directly from the application.
 
-* 3D View
+---
 
-* View Settings
+## Ribbon Tabs
 
-* Close View
+- [View Tab](View-Tab)
+- [Edit Tab](Edit-Tab)
+- [Simulate Tab](Simulate-Tab)
+- [Results Tab](Results-Tab)
+- [Tools Tab](Tools-Tab)
 
-* Select by Filter
+---
 
-* Select by Guid
+## Keyboard Shortcuts
 
-* Reveal Hidden
+See: [Keyboard Shortcuts](Keyboard-Shortcuts)
 
-* View Range
+---
+
+## Notes
+
+- Documentation is to be generated automatically.
+- Last update: 2026-02-16
+
