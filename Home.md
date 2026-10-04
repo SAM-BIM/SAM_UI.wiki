@@ -7,6 +7,12 @@ All UI commands, shortcuts and groupings are extracted directly from the applica
 
 ---
 
+## User Guides
+
+- [User Libraries and Builder](User-Libraries-and-Builder)
+
+---
+
 ## Ribbon Tabs
 
 - [View Tab](View-Tab)
