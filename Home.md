@@ -9,6 +9,7 @@ All UI commands, shortcuts and groupings are extracted directly from the applica
 
 ## User Guides
 
+- [Part O — Prepare & Run](Part-O-Prepare-and-Run)
 - [User Libraries and Builder](User-Libraries-and-Builder)
 
 ---
@@ -16,10 +17,10 @@ All UI commands, shortcuts and groupings are extracted directly from the applica
 ## Ribbon Tabs
 
 - [View Tab](View-Tab)
-- [Edit Tab](Edit-Tab)
-- [Simulate Tab](Simulate-Tab)
-- [Results Tab](Results-Tab)
-- [Tools Tab](Tools-Tab)
+- Edit Tab (page not yet published)
+- Simulate Tab (page not yet published)
+- Results Tab (page not yet published)
+- Tools Tab (page not yet published)
 
 ---
 
