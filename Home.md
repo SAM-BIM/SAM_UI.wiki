@@ -2,8 +2,8 @@
 
 Welcome to the SAM_UI reference documentation.
 
-This wiki is to be automatically generated from the source code.
-All UI commands, shortcuts and groupings are extracted directly from the application.
+This wiki contains user guides and UI reference pages.
+The Part O guide is synced from the [repository Markdown source](https://github.com/SAM-BIM/SAM_UI/blob/sow/2026-Q3/documentation/user-guides/Part-O-Prepare-and-Run.md).
 
 ---
 
@@ -32,6 +32,6 @@ See: [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 ## Notes
 
-- Documentation is to be generated automatically.
-- Last update: 2026-02-16
+- The published View Tab and Keyboard Shortcuts pages remain available.
+- Last update: 2026-10-05
 
